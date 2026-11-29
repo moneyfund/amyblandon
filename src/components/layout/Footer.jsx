@@ -136,10 +136,10 @@ export default function Footer() {
         © 2026 - Amy Blandón.com | Powered by{' '}
         <a
           className="public-footer__creator-link"
-          href="https://xarcon-creative.vercel.app/"
+          href="https://xarcontech.com/"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Visitar XARCON Creative, creadores del sitio"
+          aria-label="Visitar XARCON TECH, creadores del sitio"
         >
           <strong>XARCON</strong>
           <span className="public-footer__creator-arrow" aria-hidden="true">↗</span>
